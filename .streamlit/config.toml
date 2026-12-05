@@ -1,0 +1,20 @@
+# Hardened defaults for a single-user, local app.
+[server]
+address = "127.0.0.1"          # only this computer can open the app
+headless = true
+enableXsrfProtection = true
+enableCORS = true
+maxUploadSize = 500            # MB (LinkedIn archives can be large)
+fileWatcherType = "none"
+
+[browser]
+gatherUsageStats = false       # no telemetry
+serverAddress = "localhost"
+
+[client]
+showErrorDetails = "none"      # never show stack traces (which could contain data) in the browser
+toolbarMode = "minimal"
+
+[theme]
+primaryColor = "#0A66C2"
+font = "sans serif"

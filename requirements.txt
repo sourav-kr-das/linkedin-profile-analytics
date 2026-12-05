@@ -1,0 +1,6 @@
+streamlit>=1.50
+pandas>=2.1
+plotly>=5.18
+openpyxl>=3.1
+cryptography>=42.0
+tzdata>=2024.1          # time-zone database (needed on Windows)

@@ -1,0 +1,36 @@
+{
+  "timezone": "Asia/Kolkata",
+  "home_countries": ["India"],
+  "session_timeout_minutes": 15,
+  "target_roles": {
+    "Data Engineer": ["SQL", "Python", "ETL", "Data Modeling", "Data Warehousing", "Apache Spark",
+                      "Apache Airflow", "Kafka", "AWS", "Git", "CI/CD", "dbt"],
+    "Snowflake Data Engineer": ["Snowflake", "SQL", "Snowpipe", "Streams", "Tasks", "Dynamic Tables",
+                                "Snowpark", "Python", "dbt", "Data Modeling", "AWS", "Performance Tuning"],
+    "Cloud Data Engineer (AWS)": ["AWS", "S3", "AWS Glue", "Amazon Redshift", "AWS Lambda", "Athena",
+                                  "Python", "PySpark", "Terraform", "SQL", "Airflow", "IAM"],
+    "Analytics Engineer": ["SQL", "dbt", "Data Modeling", "Snowflake", "Looker", "Power BI", "Tableau",
+                           "Python", "Git", "Testing", "Dimensional Modeling"]
+  },
+  "hr_keywords": ["hr", "hrbp", "human resource*", "recruit*", "talent", "hiring", "staffing",
+                  "people partner", "people operations", "ta lead", "ta partner", "headhunter"],
+  "role_groups": [
+    {"group": "Leadership", "keywords": ["ceo", "cto", "cio", "cfo", "coo", "founder", "co-founder", "vp",
+                                         "vice president", "director", "head of", "president"]},
+    {"group": "Manager", "keywords": ["manager", "lead"]},
+    {"group": "Data / Engineering", "keywords": ["data", "engineer*", "developer", "architect", "analyst",
+                                                 "scientist", "devops", "cloud", "software", "sde", "programmer"]},
+    {"group": "Student / Fresher", "keywords": ["student", "intern", "fresher", "graduate", "trainee"]}
+  ],
+  "tech_title_keywords": ["data", "engineer*", "analyst", "developer", "architect", "scientist", "devops"],
+  "recruiter_message_keywords": ["opportunit*", "opening*", "position", "hiring", "job", "jd", "resume", "cv",
+                                 "interview*", "notice period", "ctc", "recruit*", "candidate", "shortlist*",
+                                 "requirement", "vacanc*", "this role", "apply"],
+  "skill_vocabulary": ["Snowflake", "Snowpipe", "Snowpark", "dbt", "Airflow", "Kafka", "Databricks", "Spark",
+                       "PySpark", "Iceberg", "Delta Lake", "Terraform", "Docker", "Kubernetes", "Azure", "GCP",
+                       "Power BI", "Tableau", "Looker", "Streamlit", "Git", "Time Travel", "Zero-Copy Cloning"],
+  "search_stopwords": ["the", "a", "an", "in", "for", "and", "of", "to", "at", "on", "with", "jobs", "job"],
+  "checklist": {"headline_min_chars": 40, "summary_min_chars": 300, "min_skills": 5, "good_skills": 15,
+                "role_description_min_chars": 100},
+  "cert_expiry_warning_days": 90
+}

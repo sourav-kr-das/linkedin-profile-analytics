@@ -1,0 +1,22 @@
+# ---- personal data: NEVER commit ----
+data/*
+!data/.gitkeep
+sample_data/
+*.csv
+*.xlsx
+*.zip
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# ---- editors / OS ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
